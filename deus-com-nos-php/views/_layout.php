@@ -7,10 +7,10 @@ $adminLayout = ($page === 'admin' && is_admin());
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <title><?= e($title) ?></title>
     <meta name="description" content="DEUS COM NOS : chaussures, sacs, tissus wax et perruques. Commandez en ligne et payez à la livraison.">
-    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%23293653'/%3E%3Ctext x='32' y='43' font-size='32' text-anchor='middle' fill='%23e2ddf5' font-family='Georgia,serif'%3ED.%3C/text%3E%3C/svg%3E">
-    <meta name="theme-color" content="#293653">
-    <link rel="stylesheet" href="style.css?v=20261117-cinema-hd-2">
-    <link rel="stylesheet" href="payments.css?v=20261117-netikash">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%2339251e'/%3E%3Ctext x='32' y='43' font-size='32' text-anchor='middle' fill='%23f4e4d4' font-family='Georgia,serif'%3ED.%3C/text%3E%3C/svg%3E">
+    <meta name="theme-color" content="#39251e">
+    <link rel="stylesheet" href="style.css?v=20261222-maquette-chocolat">
+    <link rel="stylesheet" href="maquette-chocolat.css?v=20261222-1">\n    <link rel="stylesheet" href="payments.css?v=20261117-netikash">
 </head>
 <body>
 <?php if ($adminLayout): ?>
@@ -26,7 +26,7 @@ $adminLayout = ($page === 'admin' && is_admin());
         </nav>
     </header>
 <?php else: ?>
-    <div class="announcement">LA MODE QUI VOUS RESSEMBLE <span>✦</span> PAIEMENT À LA LIVRAISON</div>
+    <div class="announcement">PAIEMENT À LA LIVRAISON DISPONIBLE</div>
     <header>
         <nav class="nav">
             <a class="logo" href="index.php"><span class="brand-mark">D.</span> DEUS COM NOS</a>
