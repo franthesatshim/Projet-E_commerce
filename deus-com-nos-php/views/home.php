@@ -39,10 +39,10 @@ $latest = $db->query(
 <section class="hero">
     <div class="hero-copy" data-hero-copy>
         <span class="hero-kicker">NOUVELLE COLLECTION · DEUS COM NOS</span>
-        <h1>Votre style.<br><em>Votre signature.</em></h1>
-        <p>Chaussures, sacs, tissus wax et perruques. Une sélection pensée pour exprimer votre personnalité.</p>
+        <h1>L’allure vous<br><em>appartient.</em></h1>
+        <p>Chaussures, sacs, tissus wax et perruques. Trouvez les pièces qui expriment votre style.</p>
         <div class="hero-actions"><a class="btn" href="?page=shop">Découvrir la collection <span aria-hidden="true">↗</span></a></div>
-        <div class="hero-note"><span>✦</span> La mode à votre image</div>
+        <div class="hero-note"><span>✦</span> Paiement à la livraison disponible</div>
     </div>
     <?php if ($slides): ?>
     <div class="hero-art hero-carousel" data-carousel data-direction="next" role="region" aria-roledescription="carrousel" aria-label="Objets de mode flottants DEUS COM NOS">
@@ -78,14 +78,14 @@ $latest = $db->query(
 </section>
 
 <div class="perks">
-    <div class="perk"><span>01</span> Une sélection tendance</div>
-    <div class="perk"><span>02</span> Des styles variés</div>
+    <div class="perk"><span>01</span> Livraison disponible dans toute la RDC</div>
+    <div class="perk"><span>02</span> Paiement à la livraison</div>
     <div class="perk"><span>03</span> Paiement à la livraison</div>
-    <div class="perk"><span>04</span> À votre écoute</div>
+    <div class="perk"><span>04</span> Service client à votre écoute</div>
 </div>
 
 <?php if ($shopCategories): ?>
-<div class="section-title"><h2>Explorez nos univers</h2><a href="?page=shop">Voir tout →</a></div>
+<div class="section-title"><h2>Nos catégories</h2><a href="?page=shop">Voir tout →</a></div>
 <div class="category-showcase">
     <?php foreach ($shopCategories as $c): ?>
         <a class="category-tile" href="?page=shop&amp;category=<?= (int)$c['id'] ?>" aria-label="Explorer <?= e($c['name']) ?>">
@@ -98,7 +98,7 @@ $latest = $db->query(
 </div>
 <?php endif ?>
 
-<div class="section-title"><h2>Les pièces du moment</h2><a href="?page=shop">Explorer toute la boutique →</a></div>
+<div class="section-title"><h2>Produits populaires</h2><a href="?page=shop">Explorer toute la boutique →</a></div>
 <div class="grid catalog-grid home-grid">
     <?php foreach ($latest as $p) render_card($p); ?>
 </div>
